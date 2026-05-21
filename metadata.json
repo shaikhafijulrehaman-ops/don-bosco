@@ -1,0 +1,6 @@
+{
+  "name": "Don Bosco CBSE School",
+  "description": "Premium modern international school website and learning management portal with real-time admissions, dashboards, notices, and student/teacher integrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
