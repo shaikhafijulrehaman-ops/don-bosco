@@ -8,19 +8,19 @@ export default function Facilities() {
   const slides = [
     {
       title: 'Smart Learning Classrooms',
-      image: 'https://lh3.googleusercontent.com/aida/ADBb0uh3PtcckqZJk4O5OY9FXSCd_Q35gP6d9whGC0w7FzSR08kDGxJuadtQPAxPyH2tSNHVEVx_JVPzOdnWBJ6dXndKC8UGO5KfaT-I7qxkSY4BkfDyjbYQOHzlk_mA2_jQI0619lR9-7xNA3wMX6wcrhomVDld4uBcWjdLLVxJJC5yHPRFUXByG9JeXpmQKXzpBEKg6kkQ6vm0gamlW3rqKOpwhtZIajPFiV7e9mfMr7r_AajcTsO61NxgQww',
+      image: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80',
       desc: 'Our academic rooms are fitted with digital writing boards, custom projectors, climate control, and ergonomically paired furniture to support healthy posture.',
       highlight: 'Interactive touch projector boards'
     },
     {
       title: 'Digital Research Library',
-      image: 'https://lh3.googleusercontent.com/aida/ADBb0uity7Jn5simuhYPlcOAD2PxtT6XFUgJrVey8zLPuxU-aNl2G-ELXwbL2WYz9uSTuf6DHaXGqBfZy3YQNXvbtSlTSUES2-Dw0hWDLKih18RiuoBavHZTWIalA9bPVOsG6fyfcYgsMtUOAQgqhjrqW1VhhbW153NFOhQSdavDtLcYxoTF3iRg7h-mcuoDDrJXsBSXAkPuW49ogbyZDtMSY_T1v4Q74vRiSWqF6z3Bi98T_aKlovBfypnnHg',
+      image: 'https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1200&q=80',
       desc: 'Quiet, airy reading blocks housing over 15,000 national reference publications, literary books, board question records, and standalone high-speed coding nodes.',
       highlight: '15,000+ educational print volumes'
     },
     {
       title: 'Chemistry & Physics Blocks',
-      image: 'https://lh3.googleusercontent.com/aida/ADBb0ugZV4TO1ZQVa0RqSy-RlLEOhI9HqpX_32EG0X5jE2ztD1AuMxEUOV52PfWVPnKYl53Mhg_rwb6ZBKaOarqeaFmrx1E14ritgbOShoUvkDcetTzWeJ1O8Y_1YuJO_eqLLjU5drjEZSpYKK5ACfLRVCRKigsrEZRnLRypv3Y16U6QQDFB_LoXhPMId7cyc3Zg8taFkYUVYpuzoNIVVDLOAqGyzbFNQ4YDiQh4RnuiOTyrefnXU7AxK0dXFYU',
+      image: 'https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1200&q=80',
       desc: 'Fitted with advanced safety modules, state-of-the-art experiment kits, diagnostic weights, and interactive instruction screens for practical excellence.',
       highlight: 'Full fire security & safe exhaust hooding'
     },

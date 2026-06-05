@@ -12,7 +12,7 @@ const programs = [
     badge: "GRADES I - V",
     title: "Primary Education",
     description: "Laying key foundations in literacy, logic, and self-awareness through playfields, tactile blocks, drawing lessons, and activity-based visual curricula.",
-    imageUrl: "https://lh3.googleusercontent.com/aida/ADBb0uh3PtcckqZJk4O5OY9FXSCd_Q35gP6d9whGC0w7FzSR08kDGxJuadtQPAxPyH2tSNHVEVx_JVPzOdnWBJ6dXndKC8UGO5KfaT-I7qxkSY4BkfDyjbYQOHzlk_mA2_jQI0619lR9-7xNA3wMX6wcrhomVDld4uBcWjdLLVxJJC5yHPRFUXByG9JeXpmQKXzpBEKg6kkQ6vm0gamlW3rqKOpwhtZIajPFiV7e9mfMr7r_AajcTsO61NxgQww",
+    imageUrl: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80",
     buttonText: "VIEW CORE VALUES",
     tabTarget: "about"
   },
@@ -21,7 +21,7 @@ const programs = [
     badge: "GRADES VI - X",
     title: "High School Stream",
     description: "Fostering critical thinking, advanced science experimentation, CBSE prep excellence, model building, and comprehensive analytical mathematical skills.",
-    imageUrl: "https://lh3.googleusercontent.com/aida/ADBb0ugZV4TO1ZQVa0RqSy-RlLEOhI9HqpX_32EG0X5jE2ztD1AuMxEUOV52PfWVPnKYl53Mhg_rwb6ZBKaOarqeaFmrx1E14ritgbOShoUvkDcetTzWeJ1O8Y_1YuJO_eqLLjU5drjEZSpYKK5ACfLRVCRKigsrEZRnLRypv3Y16U6QQDFB_LoXhPMId7cyc3Zg8taFkYUVYpuzoNIVVDLOAqGyzbFNQ4YDiQh4RnuiOTyrefnXU7AxK0dXFYU",
+    imageUrl: "https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1200&q=80",
     buttonText: "VIEW BOARD ACADEMICS",
     tabTarget: "disclosure"
   },
@@ -30,7 +30,7 @@ const programs = [
     badge: "IIT/FOUNDATION",
     title: "IIT & STEM Foundation",
     description: "Integrated JEE and NEET syllabus preparation alongside our state-of-the-art Atal Tinkering Lab robotics workshops, code simulators, and 3D printing.",
-    imageUrl: "https://lh3.googleusercontent.com/aida/ADBb0uity7Jn5simuhYPlcOAD2PxtT6XFUgJrVey8zLPuxU-aNl2G-ELXwbL2WYz9uSTuf6DHaXGqBfZy3YQNXvbtSlTSUES2-Dw0hWDLKih18RiuoBavHZTWIalA9bPVOsG6fyfcYgsMtUOAQgqhjrqW1VhhbW153NFOhQSdavDtLcYxoTF3iRg7h-mcuoDDrJXsBSXAkPuW49ogbyZDtMSY_T1v4Q74vRiSWqF6z3Bi98T_aKlovBfypnnHg",
+    imageUrl: "https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1200&q=80",
     buttonText: "EXPLORE INFRASTRUCTURE",
     tabTarget: "disclosure"
   }

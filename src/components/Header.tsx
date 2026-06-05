@@ -55,7 +55,7 @@ export default function Header({
           >
             <div className="relative bg-white p-1 rounded-2xl shadow-[0_8px_16px_-4px_rgba(148,163,184,0.15)] border border-white/80 shrink-0">
               <img 
-                src="https://lh3.googleusercontent.com/aida/ADBb0uj0cWD_ajf95cJV8pqHfrpNLOF89KCgT_Jutcgi1i-rKeeDJ7pCSSWpQ7kA0EIE9SIanHYNgYs8mlDwnBPJm9x3j_q6dSYFA80DWQ7M93CqTvasGtVXABuKBPHL9KlwtQR9fF3GC33mKPJmbR0IlRx-FTVeEZyz8isdmG-569es3T_5P7nGCs_j6xZU_MJd0AH1WUEmmPjb5l-YyH_zD13kmzEZxlIcSvtXMbuWHycwJ_R3HPnipx4YNnQ" 
+                src="https://www.donbosco.co.in/wp-content/uploads/Logo-1-120x120.png" 
                 alt="Don Bosco Logo" 
                 className="w-10 h-10 object-contain group-hover:scale-105 transition-transform duration-300"
               />

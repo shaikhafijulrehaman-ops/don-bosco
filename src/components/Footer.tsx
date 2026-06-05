@@ -52,7 +52,7 @@ export default function Footer({ setCurrentTab }: FooterProps) {
             <div className="flex items-center gap-3">
               <div className="bg-white p-1 rounded-full border border-gray-100 shadow-sm shrink-0">
                 <img 
-                  src="https://lh3.googleusercontent.com/aida/ADBb0uj0cWD_ajf95cJV8pqHfrpNLOF89KCgT_Jutcgi1i-rKeeDJ7pCSSWpQ7kA0EIE9SIanHYNgYs8mlDwnBPJm9x3j_q6dSYFA80DWQ7M93CqTvasGtVXABuKBPHL9KlwtQR9fF3GC33mKPJmbR0IlRx-FTVeEZyz8isdmG-569es3T_5P7nGCs_j6xZU_MJd0AH1WUEmmPjb5l-YyH_zD13kmzEZxlIcSvtXMbuWHycwJ_R3HPnipx4YNnQ" 
+                  src="https://www.donbosco.co.in/wp-content/uploads/Logo-1-120x120.png" 
                   alt="School Crest" 
                   className="w-12 h-12 object-contain"
                 />

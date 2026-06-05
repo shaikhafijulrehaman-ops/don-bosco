@@ -168,7 +168,7 @@ export default function Home({ setCurrentTab }: HomeProps) {
               {/* Main Student Showcase Image Card */}
               <div className="relative w-full max-w-md aspect-[4/3] sm:aspect-square lg:aspect-[4/3] rounded-[32px] overflow-hidden shadow-[0_20px_50px_rgba(14,165,233,0.1)] border-[6px] border-white transition-all duration-500 select-none group z-10 bg-white">
                 <img 
-                  src="https://lh3.googleusercontent.com/aida/ADBb0uh3PtcckqZJk4O5OY9FXSCd_Q35gP6d9whGC0w7FzSR08kDGxJuadtQPAxPyH2tSNHVEVx_JVPzOdnWBJ6dXndKC8UGO5KfaT-I7qxkSY4BkfDyjbYQOHzlk_mA2_jQI0619lR9-7xNA3wMX6wcrhomVDld4uBcWjdLLVxJJC5yHPRFUXByG9JeXpmQKXzpBEKg6kkQ6vm0gamlW3rqKOpwhtZIajPFiV7e9mfMr7r_AajcTsO61NxgQww" 
+                  src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80" 
                   alt="Students in Smart Class" 
                   className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-103"
                 />
@@ -310,7 +310,7 @@ export default function Home({ setCurrentTab }: HomeProps) {
               {/* Image column */}
               <div className="order-1 md:order-2 relative w-full aspect-[16/10] md:aspect-auto min-h-[260px] sm:min-h-[300px] md:min-h-full rounded-2xl overflow-hidden shadow-md">
                 <img 
-                  src="https://lh3.googleusercontent.com/aida/ADBb0uh3PtcckqZJk4O5OY9FXSCd_Q35gP6d9whGC0w7FzSR08kDGxJuadtQPAxPyH2tSNHVEVx_JVPzOdnWBJ6dXndKC8UGO5KfaT-I7qxkSY4BkfDyjbYQOHzlk_mA2_jQI0619lR9-7xNA3wMX6wcrhomVDld4uBcWjdLLVxJJC5yHPRFUXByG9JeXpmQKXzpBEKg6kkQ6vm0gamlW3rqKOpwhtZIajPFiV7e9mfMr7r_AajcTsO61NxgQww" 
+                  src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80" 
                   alt="Students in Smart Class" 
                   className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
@@ -358,7 +358,7 @@ export default function Home({ setCurrentTab }: HomeProps) {
               {/* Image column */}
               <div className="order-1 md:order-1 relative w-full aspect-[16/10] md:aspect-auto min-h-[260px] sm:min-h-[300px] md:min-h-full rounded-2xl overflow-hidden shadow-md">
                 <img 
-                  src="https://lh3.googleusercontent.com/aida/ADBb0uity7Jn5simuhYPlcOAD2PxtT6XFUgJrVey8zLPuxU-aNl2G-ELXwbL2WYz9uSTuf6DHaXGqBfZy3YQNXvbtSlTSUES2-Dw0hWDLKih18RiuoBavHZTWIalA9bPVOsG6fyfcYgsMtUOAQgqhjrqW1VhhbW153NFOhQSdavDtLcYxoTF3iRg7h-mcuoDDrJXsBSXAkPuW49ogbyZDtMSY_T1v4Q74vRiSWqF6z3Bi98T_aKlovBfypnnHg" 
+                  src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1200&q=80" 
                   alt="Don Bosco Library & Research" 
                   className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
